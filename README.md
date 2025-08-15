@@ -70,3 +70,10 @@ This study does not support the hypothesis that longer storage duration of trans
 
 Further research involving larger, multicentric cohorts and prospective designs would help clarify these findings and potentially identify the subgroup of patients who might be more susceptible to the effects of older transfused blood. Additionally, exploring molecular changes in stored blood over time could provide insights into the biological mechanisms underlying these clinical observations.
 
+## 📄 License
+
+This project is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/).
+
+© 2025 Emmanuel Fle Chea. See the LICENSE file for full terms and usage guidelines.
+
+
