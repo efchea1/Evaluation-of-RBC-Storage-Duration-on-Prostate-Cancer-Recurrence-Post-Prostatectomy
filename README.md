@@ -1,6 +1,6 @@
 # RBC Storage Duration and Prostate Cancer Recurrence After Prostatectomy
 
-Does transfusing older stored blood during prostate cancer surgery lead to earlier cancer recurrence? A survival analysis in SAS (with a Python check) of 316 men from the Cleveland Clinic cohort studied by Cata et al. (*Mayo Clinic Proceedings* 2011;86:120-127).
+Does transfusing older stored blood during prostate cancer surgery lead to earlier cancer recurrence? A survival analysis in SAS (with a Python check) of 316 men from the Cleveland Clinic cohort studied by Cata et al. (*Mayo Clinic Proceedings* 2011; 86:120-127).
 
 ## The problem
 
